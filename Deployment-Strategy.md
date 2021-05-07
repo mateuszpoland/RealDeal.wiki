@@ -2,3 +2,8 @@ App will be deployed in multi-tenant format with shared database. One schema per
 https://blog.rkot.pl/aplikacje-multi-tenant-w-php-czesc-ii-konfiguracja-symfony-i-doctrine/
 
 Nginx configuration: https://serversforhackers.com/c/nginx-multi-tenancy
+
+The app will be first deployed manually to production AWS instance, 
+based on course : https://www.udemy.com/course/devops-project-cicd-with-git-gitlab-jenkins-and-django/
+and: https://www.udemy.com/course/nginx-apache-ssl-encryption-certification-course/
+
