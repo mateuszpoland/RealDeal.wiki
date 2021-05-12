@@ -3,7 +3,11 @@ https://blog.rkot.pl/aplikacje-multi-tenant-w-php-czesc-ii-konfiguracja-symfony-
 
 Nginx configuration: https://serversforhackers.com/c/nginx-multi-tenancy
 
-The app will be first deployed manually to production AWS instance, 
+The app will be first deployed manually to production AWS instance
+
+1. Pointing domain name to EC2 instance:
+https://aws.amazon.com/getting-started/hands-on/get-a-domain/
+ 
 based on course : https://www.udemy.com/course/devops-project-cicd-with-git-gitlab-jenkins-and-django/
 and: https://www.udemy.com/course/nginx-apache-ssl-encryption-certification-course/
 
