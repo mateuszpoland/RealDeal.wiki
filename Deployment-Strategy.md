@@ -1,6 +1,9 @@
 App will be deployed in multi-tenant format with shared database. One schema per tenant.
 https://blog.rkot.pl/aplikacje-multi-tenant-w-php-czesc-ii-konfiguracja-symfony-i-doctrine/
 
+Separate frontend and backend with SSL nginx reverse proxy:
+https://www.freecodecamp.org/news/docker-nginx-letsencrypt-easy-secure-reverse-proxy-40165ba3aee2/
+
 Nginx configuration: https://serversforhackers.com/c/nginx-multi-tenancy
 
 The app will be first deployed manually to production AWS instance
