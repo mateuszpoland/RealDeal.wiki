@@ -14,3 +14,5 @@ https://aws.amazon.com/getting-started/hands-on/get-a-domain/
 based on course : https://www.udemy.com/course/devops-project-cicd-with-git-gitlab-jenkins-and-django/
 and: https://www.udemy.com/course/nginx-apache-ssl-encryption-certification-course/
 
+2. Reddit thread : 
+https://www.reddit.com/r/aws/comments/7f8hku/advice_please_multi_tenant_saas_on_ecs/
